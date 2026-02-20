@@ -1,0 +1,17 @@
+tag,mode,instance,P,best_length,error_percent,time_seconds
+RESULT,serial,tsplib-master/berlin52.tsp,1,7544.37,0.03,0.318
+RESULT,parallel,tsplib-master/berlin52.tsp,2,7544.37,0.03,0.165
+RESULT,parallel,tsplib-master/berlin52.tsp,4,7544.37,0.03,0.080
+RESULT,parallel,tsplib-master/berlin52.tsp,8,7544.37,0.03,0.094
+RESULT,serial,tsplib-master/d198.tsp,1,15811.34,0.20,5.270
+RESULT,parallel,tsplib-master/d198.tsp,2,15823.28,0.27,2.776
+RESULT,parallel,tsplib-master/d198.tsp,4,15827.03,0.30,1.356
+RESULT,parallel,tsplib-master/d198.tsp,8,15812.11,0.20,1.094
+RESULT,serial,tsplib-master/pr439.tsp,1,107248.92,0.03,28.417
+RESULT,parallel,tsplib-master/pr439.tsp,2,107479.40,0.24,14.227
+RESULT,parallel,tsplib-master/pr439.tsp,4,107712.40,0.46,7.148
+RESULT,parallel,tsplib-master/pr439.tsp,8,107590.93,0.35,4.923
+RESULT,serial,tsplib-master/pr1002.tsp,1,262664.97,1.40,172.000
+RESULT,parallel,tsplib-master/pr1002.tsp,2,261687.39,1.02,95.159
+RESULT,parallel,tsplib-master/pr1002.tsp,4,262788.33,1.45,52.349
+RESULT,parallel,tsplib-master/pr1002.tsp,8,262629.27,1.38,39.501
